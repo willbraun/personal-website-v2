@@ -1,6 +1,8 @@
-<div>
+<div
+	class="absolute bottom-[12vh] left-1/2 h-[11.9vh] w-[101vw] -translate-x-1/2 phone:bottom-[16vh] phone:h-[8vh]"
+>
 	<svg
-		class="waves"
+		class="h-[10vh] w-full"
 		xmlns="http://www.w3.org/2000/svg"
 		xmlns:xlink="http://www.w3.org/1999/xlink"
 		viewBox="0 24 150 28"
@@ -25,32 +27,12 @@
 			<use xlink:href="#gentle-wave" x="48" y="7" fill="rgba(0,28,85,1)" opacity="1" />
 		</g>
 	</svg>
-	<svg class="bottom">
+	<svg class="h-[15vh] w-full -translate-y-px">
 		<rect width="100%" height="100%" fill="rgba(0,28,85,1)" />
 	</svg>
 </div>
 
 <style>
-	div {
-		position: absolute;
-		left: 50%;
-		transform: translateX(-50%);
-		bottom: var(--home-bottom-height);
-		width: 101vw;
-		height: 11.9vh;
-	}
-
-	.waves {
-		width: 100%;
-		height: 10vh;
-	}
-
-	.bottom {
-		width: 100%;
-		height: 15vh;
-		transform: translateY(-1px);
-	}
-
 	.parallax > use {
 		animation: move-forever 25s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
 	}
@@ -77,13 +59,6 @@
 		}
 		100% {
 			transform: translate3d(85px, 0, 0);
-		}
-	}
-
-	@media (max-width: 576px) {
-		div {
-			bottom: calc(var(--home-bottom-height-mobile) + 1vh);
-			height: 8vh;
 		}
 	}
 </style>

@@ -1,12 +1,8 @@
 <script lang="ts">
-	import './../normalize.css';
-	import './../scss/main.scss';
-	import './../app.css';
-	interface Props {
-		children?: import('svelte').Snippet;
-	}
+	import '../app.css';
+	import type { Snippet } from 'svelte';
 
-	let { children }: Props = $props();
+	let { children }: { children: Snippet } = $props();
 </script>
 
-{@render children?.()}
+{@render children()}
