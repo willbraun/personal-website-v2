@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ClassValue } from 'svelte/elements';
 	import { scrollToSection } from '$lib/utils/scroll';
+	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
 		target: string;
@@ -16,7 +16,7 @@
 <button
 	type="button"
 	class={[
-		'relative -bottom-[2vh] left-1/2 size-12 -translate-x-1/2 px-1.5 py-px phone:bottom-0 phone:size-[15vw]',
+		'relative bottom-[-2vh] left-1/2 size-12 -translate-x-1/2 px-1.5 py-px phone:bottom-0 phone:size-[15vw]',
 		direction === 'up' && 'mb-12 rotate-180',
 		className
 	]}
