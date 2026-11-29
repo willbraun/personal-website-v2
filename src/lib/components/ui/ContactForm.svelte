@@ -65,7 +65,7 @@
 
 		<!-- Honeypot field for Formspree spam filtering -->
 		<input
-			class="absolute -left-[9999px] size-0 opacity-0"
+			class="absolute left-[-9999px] size-0 opacity-0"
 			type="text"
 			name="_gotcha"
 			tabindex="-1"
