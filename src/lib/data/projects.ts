@@ -28,7 +28,7 @@ export const projects: Project[] = [
 	{
 		title: 'Music Recs',
 		description: [
-			'Music Recs is a desktop app for Apple Silicon Macs that helps you discover new music. You can specify your musical taste and the app will recommend songs to you using local AI models. Play songs in the app and link to streaming services like Spotify and Apple Music.'
+			'Finding new music can be tedious, so I created Music Recs. This is a free desktop app for Apple Silicon Macs that helps you discover new music. You can specify your musical taste and the app will recommend songs to you using local AI models. Play songs in the app and link to streaming services like Spotify and Apple Music.'
 		],
 		media: {
 			type: 'image',
