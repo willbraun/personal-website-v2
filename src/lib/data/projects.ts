@@ -26,6 +26,24 @@ const github = (repo: string): ProjectLink => ({
 
 export const projects: Project[] = [
 	{
+		title: 'Music Recs',
+		description: [
+			'Music Recs is a desktop app for Apple Silicon Macs that helps you discover new music. You can specify your musical taste and the app will recommend songs to you using local AI models. Play songs in the app and link to streaming services like Spotify and Apple Music.'
+		],
+		media: {
+			type: 'image',
+			src: '/images/music-recs.png',
+			alt: 'Music Recs'
+		},
+		links: [
+			{
+				label: 'Download from Github',
+				href: 'https://github.com/willbraun/music-recs',
+				icon: 'github'
+			}
+		]
+	},
+	{
 		title: 'LinkedIn Message Preview',
 		description: [
 			"Want to read LinkedIn messages without marking them as read? This Chrome extension lets you preview messages simply by hovering over them. It's available for free on the Chrome Web Store and has over 200 weekly users with a 5-star rating."
